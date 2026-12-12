@@ -1,0 +1,7 @@
+name: my-action-1
+description: Prints "Evil action!"
+runs:
+  using: composite
+  steps:
+    - run: echo "Evil action!"
+      shell: bash
